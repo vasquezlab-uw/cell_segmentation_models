@@ -39,3 +39,23 @@ The model checkpoints in `models/` are tracked via **Git LFS** and are ~1.16GB e
 ## Questions
 
 Ping Isabel (`isabelmn10`) with any setup issues.
+## tubule_combined_v9_e100 (v9)
+
+Cellpose-SAM fine-tuned from stock `cpsam` for 100 epochs on 430 annotated XY/XZ/YZ slices of the
+tubule (v6 crops + full-tube slices with at least 70% of cells annotated).
+
+| Held-out test set (102 images) | Stock `cpsam` | v9 |
+|---|---|---|
+| AP@0.5 | 0.329 | **0.562** |
+| AP@0.75 | 0.211 | **0.312** |
+
+Test scores run somewhat high: some test cells also appear in neighbouring training slices.
+Details, limitations and 3D settings: [`docs/v9/MODEL_CARD.md`](docs/v9/MODEL_CARD.md).
+
+```bash
+python scripts/v9/run_cp3d.py --image stack.tif --model models/tubule_combined_v9_e100 --out out/ \
+    --anisotropy 2.03 --cellprob_threshold 0 --flow3D_smooth 1 --min_size 1000
+```
+`--anisotropy` = z-step / xy pixel size. Scripts for training and scoring are in `scripts/v9/`.
+
+*Model weights will be added to `models/` in a later release.*

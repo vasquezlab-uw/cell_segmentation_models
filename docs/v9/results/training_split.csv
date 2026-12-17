@@ -1,0 +1,4 @@
+source,train,test,dropped_low_coverage
+v6 crops,160,40,0
+v7c full-tube slices (coverage >= 0.70),270,62,145
+total,430,102,145

@@ -1,0 +1,6 @@
+metric,group,cpsam_stock,tubule_combined_v9_e100
+AP@0.5,all (102 images),0.329,0.562
+AP@0.75,all (102 images),0.211,0.312
+AP@0.5,XY slices,0.603,0.761
+AP@0.5,XZ slices,0.181,0.440
+AP@0.5,YZ slices,0.228,0.505
