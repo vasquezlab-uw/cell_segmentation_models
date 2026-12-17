@@ -1,0 +1,9 @@
+stack,shape_zyx,model,flow3D_smooth,cellprob_threshold,min_size,anisotropy,cells
+lamin,81x990x2048,tubule_combined_v8_e100,,0,,,439
+lamin,81x990x2048,tubule_combined_v8_e100,,-2,,,444
+lamin,81x990x2048,tubule_combined_v9_e100,,0,,,420
+lamin,81x990x2048,tubule_combined_v9_e100,,-2,,,419
+t090,117x494x835,tubule_combined_v8_e100,1,0,1000,2.03,145
+t090,117x494x835,tubule_combined_v8_e100,1,-1,1000,2.03,147
+t090,117x494x835,tubule_combined_v9_e100,1,0,1000,2.03,149
+t090,117x494x835,tubule_combined_v9_e100,1,-1,1000,2.03,151
